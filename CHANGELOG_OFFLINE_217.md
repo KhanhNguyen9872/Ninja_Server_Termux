@@ -1,3 +1,23 @@
+v1.26.84 (bản offline/low cập nhật 23/11/2026)
+- Bản thường dùng cách nén ưu tiên máy đọc nhanh, nên file lớn hơn .83 khoảng 4,3 MB; bản máy yếu `_low.jar` thì nhỏ hơn và nhẹ hơn.
+- Sửa lỗi có thể mất đồ hoặc mất tiền nếu game bị ngắt đúng lúc nâng cấp trang bị, ghép đá, tinh luyện, trả nhiệm vụ ngày hoặc luyện pet. Giờ thao tác chỉ được tính khi đã lưu xong; lỗi giữa chừng thì giữ nguyên như trước.
+- Sửa lỗi khi phân thân đi theo: đồ rơi và kinh nghiệm tính theo đúng cấp của nhân vật chính, không lấy cấp phân thân.
+- Sửa lỗi phân thân đang được điều khiển cộng nhầm nhiệm vụ ngày, Tà thú và Danh vọng cho nhân vật chính. Đánh bằng phân thân giờ không còn tính công cho nhân vật chính.
+- Sửa lỗi hiển thị tên nhân vật khi phân thân đánh nhau, để đòn đánh và phản đòn hiện đúng người.
+- Sửa phản đòn của trang bị để hoạt động cả khi đánh thường lẫn đánh hỗn hợp.
+- Sửa thứ tự giảm sát thương khi có hiệu ứng Noel/Koro và giảm sát thương của trang bị, để ra đúng số sát thương như bản gốc.
+- Thiếu MP giờ vẫn bắt đầu hồi chiêu như bản gốc, thống nhất giữa đánh thường và đánh hỗn hợp.
+- Sửa lỗi xóa/tạo nhân vật làm lẫn điểm sự kiện hoặc dữ liệu phân thân giữa các nhân vật.
+- Sửa lỗi bán kiếm nhận ở Tajima thành Yên miễn phí; bán lại giờ chỉ nhận đúng giá của món đồ.
+- Sửa lỗi gia hạn item lần thứ hai sau khi đã gia hạn 64 món khác.
+- Phục sinh phù 1074 dùng đúng: trừ 1 món và hồi sinh tại chỗ ở map 169 như bản gốc.
+- Tăng sức chứa hiệu ứng từ 16 lên tới 128, không còn mất hiệu ứng đang có khi thêm hiệu ứng mới. Máy dò oan hồn tính đúng tổng thời gian, không cộng dư.
+- Sửa bộ pet/lồng đèn: đeo pet, đăng nhập và triệu hồi phân thân sẽ gỡ Phục sinh phù đúng như bản gốc; Máy dò không còn nuốt Thí luyện; thức ăn không còn hồi dư HP/MP khi đang đeo pet.
+- Hiệu ứng Quạt nhận đúng đồng đội ở sát mép tầm và cả đồng đội đang chết, giống bản gốc.
+- Giảm số lần lưu khi farm và khi làm nhiều thao tác liên tiếp, đỡ giật và đỡ mất dữ liệu.
+- Bản máy yếu `_low.jar` nhỏ hơn khoảng 2,4 MB: bỏ 72 ảnh nền không dùng, bỏ 69 bảng dữ liệu không dùng, ảnh nhỏ dùng 24 màu còn ảnh lớn 32 màu, giảm bộ nhớ đọc file và giảm nhịp xử lý nền. Vẫn giữ 5 bot online và lưu bảng bot mỗi 15 giây.
+- File lưu cũ vẫn chơi tiếp được. File lưu tạo bằng .84 có thêm thông tin giá bán/gia hạn của vật phẩm; nếu muốn quay lại bản cũ hơn, hãy sao lưu file lưu trước.
+
 v1.26.83 (bản offline/low cập nhật 19/11/2026)
 - Bản thường giữ gameplay, audio và tài nguyên đầy đủ.
 - Thêm `NinjaSchoolOffline_v1.26.83_low.jar` cho Nokia E71 và máy ARM11 yếu: bỏ audio, bỏ decode background/atmosphere, chạy một authority worker và giới hạn tối đa 5 bot nền online.
