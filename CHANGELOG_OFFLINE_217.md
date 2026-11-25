@@ -1,3 +1,12 @@
+v1.26.86 (bản offline/low cập nhật 25/11/2026)
+- Bản này sửa 5 lỗi người chơi báo trong log Discord + ảnh chụp màn hình. Trang tải dùng file `.86`.
+- Nokia E72: thêm watchdog authority worker, gỡ deadlock `WORKER_LOCK`/`REQUEST_LOCK`, hạ ưu tiên burst để UI không bị đói, bulk-read nhớ chunk quá cỡ, chỉ đánh dấu loaded sau khi đọc xong, không thoát MIDlet khi release-gate gặp OOM tạm thời. Giữ các frame khởi động `-28`/`-30/-127`/`-30/115`/`31` khi UI lag.
+- Buff Admin: `Item.sys` trả đúng `1 = Hỏa`, `2 = Thủy/Băng`, `3 = Phong`; hết cảnh chọn Hỏa ra Phong.
+- Danh hiệu: bỏ 5 mapping nhầm sang atlas thân `206..210` (hết xoáy tím che mặt); thêm mục "Danh hiệu: Hiện/Ẩn" trong Tùy chỉnh ngoại hình, tương thích save cũ.
+- Nâng cấp: client trả trần `16`, `p003.bin` dùng `MAX_PERCENT[15] = 2`; hết UI `(+16) -> (+17)` và crash `ArrayIndexOutOfBoundsException: 16`.
+- Đá nâng bí kíp `834/835/836`: đã đối chiếu, khớp `NSO_FINAL`, không cần sửa.
+- JAR Normal và Low đã re-seal/verify; file lưu cũ vẫn chơi tiếp được. Nên sao lưu file lưu trước khi cập nhật.
+
 v1.26.85 (bản offline/low cập nhật 25/11/2026)
 - Bản này gộp toàn bộ đợt sửa lỗi lớn tháng 11: 111 mục audit NSO_FINAL và đợt rà lại ngày 25/11. Trang tải đã bỏ file `.84`, dùng file `.85`.
 - Túi 180 ô: không còn crash hoặc hiện chỉ số âm khi mở túi/đọc dữ liệu nhân vật.
