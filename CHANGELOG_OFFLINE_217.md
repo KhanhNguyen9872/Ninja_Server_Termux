@@ -1,3 +1,31 @@
+v1.26.85 (bản offline/low cập nhật 25/11/2026)
+- Bản này gộp toàn bộ đợt sửa lỗi lớn tháng 11: 111 mục audit NSO_FINAL và đợt rà lại ngày 25/11. Trang tải đã bỏ file `.84`, dùng file `.85`.
+- Túi 180 ô: không còn crash hoặc hiện chỉ số âm khi mở túi/đọc dữ liệu nhân vật.
+- Hũ Kem Dầm: trả đúng 10–15 triệu EXP và luôn có vật phẩm thưởng.
+- Nâng cấp trang bị, ghép đá, tinh luyện, trả nhiệm vụ ngày, luyện pet, Shinwa, chế tác, Khai Hóa... chỉ được tính khi đã lưu xong; mất điện giữa chừng không còn mất đồ/mất tiền.
+- VXMM/CLTX: không còn tràn số khi đặt cược lớn, giữ được cược sau khi thoát game, không hoàn cược sai khi đang Online.
+- Chặn dup Đá cấp 9 và Ngọc Rồng; bù ô trống Ngọc 1–6 Sao; lưu điểm phân thân đúng.
+- Cải trang/mặt nạ vĩnh viễn dùng được; thú cưỡi 1238/1239 giữ vĩnh viễn; khảm ngọc hỗ trợ đá xếp chồng đúng.
+- Hóa Hình không nhận đồ đã hết hạn; danh hiệu và dòng chỉ số sinh đúng như bản gốc; tỷ lệ mặt nạ hổ 1/6; trang bị thú cưỡi giữ đúng trường hợp 0 dòng.
+- Fujuka: bình HP trong hang gương không còn crash; gương hồi HP đúng.
+- Sự kiện Hè: Diều Giấy/Diều Vải trả đúng bảng thưởng, không còn mất vật phẩm mà nhận 0.
+- Chiến đấu: phân thân đánh đúng mục tiêu/sát thương, không đánh quái khi đang ẩn; pet PvP dùng đúng phòng thủ của người bị đánh; đòn Choáng Phong không bị giảm sai.
+- Hibikou kiểm tra đủ điều kiện; đòn đánh nhiều mục tiêu đánh đủ số mục tiêu; EXP tổ đội chia đúng; tháo/đeo đồ không còn tràn HP/MP.
+- Nymoz: tính đúng kháng hệ, hiệu ứng cháy/băng, Huyết Ấn và đòn đánh của phân thân lên boss.
+- Santa Noel: xuất hiện đúng 24/12 22:00 – 25/12 02:00 (GMT+7), đúng 12 map, rải quà và chat theo nhịp; hộp quà được khóa đúng.
+- Gia Tộc Chiến: dùng đủ 8 map gốc, trận 30 phút, chờ 2 phút tại map 117, hoàn 95% khi hòa.
+- Bảng tổng kết Chiến Trường hiện top 10 gồm cả 12 bot, đúng điểm và phe.
+- Hang 65 hết giờ không còn tặng thưởng AFK; Hang 35–75 cộng điểm sushi đúng; Hang 95 không cộng điểm.
+- Làng Địa Ngục 177–179 dùng đúng bảng rơi đồ thường và boss.
+- Nhiệm vụ ngày, Ngọc Rồng, VĐMQ, Thí luyện... sửa các trường hợp tính sai hoặc không nhận.
+- Sự kiện/NPC: Hoa Thiên Điểu/Dạ Yến, Bướm Vàng, VKBOSS, Sea Games, bánh mì Cô Hồn, bánh chưng/bánh tét, Halloween, Trung Thu, Ruy Băng 8/3 và 20/10... sửa lỗi thưởng/điểm/thời gian.
+- NPC Hiệu trưởng không còn bị reset sai.
+- Lưu game: sửa lỗi "Chơi tiếp" hiện nhầm khi file lưu rỗng; đổi tên tài khoản được lưu đúng; backup thêm 3 store CustomLook.
+- Okane ưu tiên biên nhận và xóa dòng đúng; phân thân không còn kẹt trạng thái "dirty" sau khi lưu.
+- Lệnh tổ đội Online vào đúng chỗ; chat CMD 24 đọc đúng tiếng Việt.
+- Bản máy yếu: không còn tạo luồng audio vô ích; chỉ sửa đúng hai chỗ hằng số bảo trì, không đụng nhầm hằng số khác.
+- File lưu cũ vẫn chơi tiếp được. Nên sao lưu file lưu trước khi cập nhật.
+
 v1.26.84 (bản offline/low cập nhật 23/11/2026)
 - Bản thường dùng cách nén ưu tiên máy đọc nhanh, nên file lớn hơn .83 khoảng 4,3 MB; bản máy yếu `_low.jar` thì nhỏ hơn và nhẹ hơn.
 - Sửa lỗi có thể mất đồ hoặc mất tiền nếu game bị ngắt đúng lúc nâng cấp trang bị, ghép đá, tinh luyện, trả nhiệm vụ ngày hoặc luyện pet. Giờ thao tác chỉ được tính khi đã lưu xong; lỗi giữa chừng thì giữ nguyên như trước.
