@@ -1,3 +1,26 @@
+v1.26.88 (bản offline/low cập nhật 27/11/2026)
+- Sửa lỗi 1 con quái mỗi map có HP bất thường (lên tới 11,4M ở quái thường hoặc 1,14 tỷ HP ở Thủ Lĩnh): `originalRandomMobHp` đã chia lại hệ số `200x` khi slot Tà Thú được hạ thành quái thường/Tinh Anh/Thủ Lĩnh ở các khu không chia hết cho 5 (Khu 1–4...), đồng thời khôi phục thời gian hồi sinh `20s`/`40s`. Tà Thú thật ở khu chia hết cho 5 (Khu 0, 5, 10...) vẫn giữ nguyên `200x` HP và hồi sinh `300s`.
+- Sửa giao diện 352x416 (nút menu 3 gạch đè lên số cấp độ góc trên trái), sửa hiện chữ `"Né"` khi đánh hụt lên quái, và chỉnh phạm vi nhặt tự động (`autoRange`).
+- Sửa lỗi phân thân / đánh quái: bỏ cơ chế tự dịch chuyển khi né quá nhiều (`autoAvoid`), Tiêu đánh nhanh không bị kẹt hồi chiêu do lệch nhịp nhẹ, phân thân đi theo chủ khi dùng `CMD 119` để không đứng ngoài tầm đánh hụt, và phân thân Quạt không còn đốt 2.000 MP vô ích vào chiêu 72 hay ghi đè buff 51/52 mạnh hơn của chủ.
+- Sửa sự kiện Virus Koro (hiện đúng pet Virus `233`, báo rõ `-80%` sát thương, về Làng/Trường tự giải độc và trả lại pet đang đeo), sửa lỗi Khai Hóa nhánh 4 dòng cộng nhầm chỉ số, và thêm chỉ số mặc định cho bí kíp `397..402` + cache revision `CustomLook`.
+- Tối ưu hiệu năng CPU và bộ nhớ: thay thế `Hashtable`/`Integer` boxing bằng bảng hash mở địa chỉ (open-addressing) trên `OfflineOnlineWorld`, `OfflineOnlineRemoteActors`; cache lazy bộ đếm mob/player/drop; cache digest FNV-1a trong `OfflineBots`; `OfflineCharacterSaves` đọc/ghi journal bằng thao tác byte trực tiếp và bỏ qua ghi flash khi payload trùng lặp; `pumpPetPve` gửi gói byte cố định không cấp phát stream; `updateMobs` chỉ kiểm tra target online khi đang ở chế độ online.
+- JAR Normal và Low đã re-seal/verify; file lưu cũ vẫn chơi tiếp được. Nên sao lưu file lưu trước khi cập nhật.
+
+v1.26.87 (bản offline/low cập nhật 26/11/2026)
+- Bản này đóng toàn bộ P0/P1 từ đợt audit NSO_FINAL ngày 26/11: 114 mục ĐÃ SỬA, 0 bỏ dở, 14 miễn (có xác nhận vận hành). Trang tải dùng file `.87`.
+- Lưu game: sửa lỗi store record 3 bị ghi đè sai; phân thân không còn kẹt trạng thái "dirty" sau khi lưu.
+- Hộ tống/Pháo hoa: tách đúng portGap hộ tống và pháo hoa, không còn dùng nhầm.
+- Mua đồ: hoàn tiền đúng khi túi đầy giữa chừng; seal/manual refund đúng lượt.
+- Gia tộc Online: quỹ pet gia tộc đúng; kết nối lại (reconnect resume) không còn báo không có phiên cũ.
+- Hiệu ứng: id 0–255 được xử lý đúng; bot không còn dùng nhầm hiệu ứng 19/20; giảm sát thương Noel/Koro đúng thứ tự.
+- Admin gift: kiểm tra chỗ trống trước khi trao; boss tổ đội đúng thứ tự đánh; thưởng boss đúng người.
+- Halloween: tách đúng trường hung/vinh; hộp ma quỷ không còn mất hộp hoặc mất chìa; hang Nymoz yêu cầu đúng thiệp mời.
+- Pet: nhịp PvE và PvP đúng cadence; lọc quái đúng map trước khi đánh.
+- Mid-Autumn: bỏ bậc thưởng đã hết, không còn trao nhầm đồ ngoài danh sách.
+- Sự kiện cũ: fallback menu đúng; trứng hang 177 được giữ khi rời map; bảng pháo hoa/Tết không còn gộp điểm sai.
+- Noel: vật phẩm NOEL_GOLD2/người tuyết vàng dùng đúng bảng quà.
+- JAR Normal và Low đã re-seal/verify; file lưu cũ vẫn chơi tiếp được. Nên sao lưu file lưu trước khi cập nhật.
+
 v1.26.86 (bản offline/low cập nhật 25/11/2026)
 - Bản này sửa 5 lỗi người chơi báo trong log Discord + ảnh chụp màn hình. Trang tải dùng file `.86`.
 - Nokia E72: thêm watchdog authority worker, gỡ deadlock `WORKER_LOCK`/`REQUEST_LOCK`, hạ ưu tiên burst để UI không bị đói, bulk-read nhớ chunk quá cỡ, chỉ đánh dấu loaded sau khi đọc xong, không thoát MIDlet khi release-gate gặp OOM tạm thời. Giữ các frame khởi động `-28`/`-30/-127`/`-30/115`/`31` khi UI lag.
