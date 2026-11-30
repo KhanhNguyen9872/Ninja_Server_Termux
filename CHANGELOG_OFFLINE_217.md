@@ -1,3 +1,11 @@
+v1.26.89 (bản offline/low cập nhật 30/11/2026)
+- Hành trang và rương đồng bộ lại toàn bộ ô sau khi sắp xếp. Đã kiểm tra túi 180 ô, chồng 65.535 vật phẩm và số lượng còn lại sau khi dùng hoặc bán một phần.
+- Khi Item Del chạy cùng lật hình hoặc mở quà sự kiện, các thao tác tự động chờ khi hàng đợi cập nhật dồn lại. Item Del bỏ qua yêu cầu nếu ô đã đổi. Client điền ô thưởng sau khi đọc đủ dữ liệu, và tự đồng bộ lại hành trang cùng số Yên nếu lỡ gói cập nhật.
+- Sơn Hải Vực dừng quét sau một lượt qua các khu khi hết mục tiêu hợp lệ. Auto đánh tiếp khi gặp quái phù hợp. Đã kiểm tra cả tuyến chọn sẵn và chuyển khu thủ công.
+- Hang 9x dùng đúng bộ lọc Thường, Tinh Anh, Thủ Lĩnh và quái chỉ định. Auto chờ ở phòng chưa dọn khi bộ lọc loại hết mục tiêu. Boss phù hợp vẫn cộng điểm và tiếp tục tiến trình phòng.
+- Giảm lượt vẽ thừa cho chữ và bản đồ, tái sử dụng dữ liệu đọc từ gói tài nguyên và nội dung hiển thị của quái đang chọn.
+- JAR Normal và Low đã ký và kiểm tra SHA-256. Cả hai bản mở lại được save RMS từ bản trước trong kiểm thử trên MicroEmulator.
+
 v1.26.88 (bản offline/low cập nhật 27/11/2026)
 - Sửa lỗi 1 con quái mỗi map có HP bất thường (lên tới 11,4M ở quái thường hoặc 1,14 tỷ HP ở Thủ Lĩnh): `originalRandomMobHp` đã chia lại hệ số `200x` khi slot Tà Thú được hạ thành quái thường/Tinh Anh/Thủ Lĩnh ở các khu không chia hết cho 5 (Khu 1–4...), đồng thời khôi phục thời gian hồi sinh `20s`/`40s`. Tà Thú thật ở khu chia hết cho 5 (Khu 0, 5, 10...) vẫn giữ nguyên `200x` HP và hồi sinh `300s`.
 - Sửa giao diện 352x416 (nút menu 3 gạch đè lên số cấp độ góc trên trái), sửa hiện chữ `"Né"` khi đánh hụt lên quái, và chỉnh phạm vi nhặt tự động (`autoRange`).
