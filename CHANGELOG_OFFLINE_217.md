@@ -1,3 +1,18 @@
+v1.26.91 (bản offline/low cập nhật 04/12/2026)
+- **Xem thuộc tính trang bị trên máy phím cứng** — Cuộn tới được những dòng cuối trên màn hình 320×240 như Nokia E72 và E5. Nút **Xem** trong cửa hàng vẫn hoạt động. [Báo lỗi #182](https://github.com/KhanhNguyen9872/Ninja_Server_Termux/issues/182)
+- **Kho gia tộc** — Đồ gửi tới nhân vật ở slot khác vào đúng hành trang. Túi đầy thì kho giữ nguyên. Khi ghi save lỗi, giao dịch có thể khôi phục và chỉ báo thành công sau khi lưu xong.
+- **Rikudou và Gia tộc chiến** — Lệnh săn boss giữ mục tiêu, bản đồ, tiến độ và lượt sau khi nạp lại. Bot được mời theo đội vào trận, qua khu kết quả và về vị trí cũ.
+- **Nhiệm vụ** — Khoáng thạch, nấm và tinh thể băng hồi theo đợt của từng khu. Lấy nước, đào bảo vật và câu cá có thông báo bắt đầu chờ và tự đóng khi hoàn tất hoặc hủy.
+- **Phòng Multiplayer** — Hết trận, người tham gia được trả về đúng map, khu và tọa độ trước trận. Aisubaagu 42 có nội tại hợp lệ có thể trói người chơi ngoài tầm mà không trừ HP hoặc MP. Các thay đổi này cần relay Multiplayer đã cập nhật.
+- Hai JAR đã được ký và kiểm tra SHA‑256. Đã kiểm thao tác cuộn trên MicroEmulator ở 320×240.
+
+v1.26.90 (bản offline/low cập nhật 03/12/2026)
+- **Xem đồ trong cửa hàng trên máy phím cứng (Nokia E71, E72, E5)** — Hiện nút **Xem** ở giữa thanh phím và thêm mục **Xem** trong menu Mua, giúp xem rõ thông tin vật phẩm trước khi mua.
+- **Chiến đấu, thú cưng và phân thân** — Sửa tầm hồi sinh của Quạt, điểm kinh nghiệm của Mưa Băng, hồi chiêu và hiệu ứng trói chân của Aisubaagu. Thú cưng đánh được cả boss đơn (Thập Vĩ, Thất Thú Ải, Thử thách một mình) và hỗ trợ khi đang điều khiển phân thân.
+- **Nhiệm vụ và nhặt đồ** — Câu cá, đào bảo vật, lấy nước và nhặt nấm có đủ thời gian chờ và dừng lại nếu bị quái đánh; tự tìm lại đồ nhiệm vụ nếu đổi ô trong hành trang; phạm vi nhặt đồ chính xác hơn.
+- **Sự kiện và bản đồ** — Sửa lượng máu bị trừ khi trời lạnh sự kiện Noel và khi ngạt thở trong Lãnh địa gia tộc; sửa quà săn Tà Thú cho đúng sự kiện.
+- **Gia tộc và tổ đội** — Hiện đúng ngày lập gia tộc, chia được đồ từ kho gia tộc cho thành viên bot đang online, sửa nhiệm vụ tổ đội Rikudou và sửa lỗi mời/vào Gia tộc chiến trong phòng chơi chung.
+
 v1.26.89 (bản offline/low cập nhật 30/11/2026)
 - Hành trang và rương đồng bộ lại toàn bộ ô sau khi sắp xếp. Đã kiểm tra túi 180 ô, chồng 65.535 vật phẩm và số lượng còn lại sau khi dùng hoặc bán một phần.
 - Khi Item Del chạy cùng lật hình hoặc mở quà sự kiện, các thao tác tự động chờ khi hàng đợi cập nhật dồn lại. Item Del bỏ qua yêu cầu nếu ô đã đổi. Client điền ô thưởng sau khi đọc đủ dữ liệu, và tự đồng bộ lại hành trang cùng số Yên nếu lỡ gói cập nhật.
