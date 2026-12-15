@@ -1,3 +1,16 @@
+v1.26.93 (bản offline/low cập nhật 15/12/2026)
+- **Danh hiệu hiển thị và cộng đủ chỉ số** — Khôi phục bộ chỉ số mặc định cho toàn bộ danh hiệu; tự bổ sung lại chỉ số cho các danh hiệu cũ (0 dòng) khi xem thông tin (CMD 42), mặc vào hoặc tính chỉ số nhân vật, đồng thời vẫn giữ chặn lớp vẽ mặt bị lỗi.
+- **Pet gia tộc có chỉ số riêng theo loại và cấp bậc** — Các pet gia tộc (`583..589`: Hải Mã, Dị Long các bậc và Dị Long chúa) được cấp riêng chỉ số `St lên quái` và `St lên người` thay vì rơi về cùng bộ chỉ số pet mặc định; pet gọi từ kho gia tộc vẫn giữ nguyên chỉ số đã nuôi.
+- **Sửa lỗi chồng vô hạn icon buff trên thanh HUD** — Chống thêm trùng hàng buff cùng ID hiệu ứng ở phía client (như `Lửa vô hình` chồng hàng loạt icon không có bộ đếm), đưa gói thêm/sửa/xóa hiệu ứng (`-30/-101,-100,-99`) vào nhóm gói ưu tiên không bị rớt khi hàng đợi chiến đấu đầy, và chỉ gỡ theo dõi xóa hiệu ứng sau khi đã giao gói thành công.
+- Hai JAR đã được ký RSA-2048, kiểm tra SHA-256 và vượt qua cổng kiểm thử gói Normal/Low cùng bộ test runtime danh hiệu, pet gia tộc và hiệu ứng buff.
+
+v1.26.92 (bản offline/low cập nhật 05/12/2026)
+- **Đăng bán Shinwa trên máy phím cứng** — Xác nhận giá đăng đúng món lên Shinwa. Hủy chọn giữ đồ trong túi. Khi đăng thành công, món đồ được chuyển lên danh sách theo giá đã nhập và trừ đúng phí đăng.
+- **KC Nhặt và Item Nhặt** — Hút VP dùng khoảng cách đã đặt. Đá cấp 1 hiển thị trong danh sách, lưu được và có thể xóa.
+- **Sử dụng trang bị và vật phẩm** — Thao tác chọn đúng món đang tô sáng. Hộp xác nhận tiếp tục theo món đã chọn nếu nó đổi ô trong túi. [Báo lỗi #183](https://github.com/KhanhNguyen9872/Ninja_Server_Termux/issues/183)
+- **Khởi động trên giả lập** — Thêm đường đọc bù khi gói khởi động bị chậm. Nếu mất phản hồi chọn nhân vật, vòng chờ đóng và game hiện thông báo thử lại. [Báo lỗi #184](https://github.com/KhanhNguyen9872/Ninja_Server_Termux/issues/184)
+- Hai JAR đã được ký và kiểm tra SHA-256. Các thao tác phím cứng được kiểm ở 320×240 trên MicroEmulator. Cả Normal và Low đã vào được map 22 trên bản AngelChip desktop dùng để kiểm.
+
 v1.26.91 (bản offline/low cập nhật 04/12/2026)
 - **Xem thuộc tính trang bị trên máy phím cứng** — Cuộn tới được những dòng cuối trên màn hình 320×240 như Nokia E72 và E5. Nút **Xem** trong cửa hàng vẫn hoạt động. [Báo lỗi #182](https://github.com/KhanhNguyen9872/Ninja_Server_Termux/issues/182)
 - **Kho gia tộc** — Đồ gửi tới nhân vật ở slot khác vào đúng hành trang. Túi đầy thì kho giữ nguyên. Khi ghi save lỗi, giao dịch có thể khôi phục và chỉ báo thành công sau khi lưu xong.
