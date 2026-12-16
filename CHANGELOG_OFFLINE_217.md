@@ -1,3 +1,9 @@
+## v1.26.93 (15/12/2026)
+
+- **Danh hiệu hiển thị và cộng đủ chỉ số** — Khôi phục bộ chỉ số mặc định cho toàn bộ danh hiệu; tự bổ sung lại chỉ số cho các danh hiệu cũ (0 dòng) khi xem thông tin (CMD 42), mặc vào hoặc tính chỉ số nhân vật, đồng thời vẫn giữ chặn lớp vẽ mặt bị lỗi.
+- **Pet gia tộc có chỉ số riêng theo loại và cấp bậc** — Các pet gia tộc (`583..589`: Hải Mã, Dị Long các bậc và Dị Long chúa) được cấp riêng chỉ số `St lên quái` và `St lên người` thay vì rơi về cùng bộ chỉ số pet mặc định; pet gọi từ kho gia tộc vẫn giữ nguyên chỉ số đã nuôi.
+- **Sửa lỗi chồng vô hạn icon buff trên thanh HUD** — Chống thêm trùng hàng buff cùng ID hiệu ứng ở phía client (như `Lửa vô hình` chồng hàng loạt icon không có bộ đếm), đưa gói thêm/sửa/xóa hiệu ứng (`-30/-101,-100,-99`) vào nhóm gói ưu tiên không bị rớt khi hàng đợi chiến đấu đầy, và chỉ gỡ theo dõi xóa hiệu ứng sau khi đã giao gói thành công.
+
 v1.26.93 (bản offline/low cập nhật 15/12/2026)
 - **Danh hiệu hiển thị và cộng đủ chỉ số** — Khôi phục bộ chỉ số mặc định cho toàn bộ danh hiệu; tự bổ sung lại chỉ số cho các danh hiệu cũ (0 dòng) khi xem thông tin (CMD 42), mặc vào hoặc tính chỉ số nhân vật, đồng thời vẫn giữ chặn lớp vẽ mặt bị lỗi.
 - **Pet gia tộc có chỉ số riêng theo loại và cấp bậc** — Các pet gia tộc (`583..589`: Hải Mã, Dị Long các bậc và Dị Long chúa) được cấp riêng chỉ số `St lên quái` và `St lên người` thay vì rơi về cùng bộ chỉ số pet mặc định; pet gọi từ kho gia tộc vẫn giữ nguyên chỉ số đã nuôi.
