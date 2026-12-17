@@ -1,3 +1,16 @@
+## v1.26.94 (16/12/2026)
+
+- **Phím cách khi chat & phím tắt kỹ năng trên E72/E5** — Sửa phím Space (`32`) gõ mượt trong khung chat và ô nhập liệu kể cả khi không ở chế độ QWERTY; đổi 3 phím gán kỹ năng từ `Q W E` sang `" ( )` để đồng bộ với di chuyển bàn phím số và không còn xung đột chữ khi chat.
+- **Sửa crash & tàng hình khi mặc Khẩu Trang (`921`)** — Định tuyến Khẩu Trang (`921`) sang trang bị 2 (TB2), tự động sửa các file save cũ đã bị kẹt ở ô mặt nạ khi đăng nhập và chặn lỗi chỉ số `part` âm ở bộ vẽ nhân vật.
+- **Vào Làng Cổ (`490`) và Làng Truyền Thuyết (`833`) ổn định** — Gửi lệnh làm sạch map trước khi dịch chuyển và sửa lỗi đóng sớm stream `MAP_INFO` khi tải map template `>= 160` (như Làng Truyền Thuyết `162`), hết bị đá văng ngay khi vào map.
+- **Nhiệm vụ đào bảo (`233..235`)** — Bấm Sử dụng item bản đồ sẽ tự mở popup hiển thị hình bản đồ kho báu ngay lập tức.
+- **Thất thú ải mở đánh tự do** — Gỡ giới hạn lịch cố định/chờ 30 phút và bổ sung chế độ đánh solo khi tắt Bot để hoàn thành ải nhận Rương Thất Thú làm nhiệm vụ.
+- **Ninja tài năng (Kanata) & Ninja đệ nhất (Guriin)** — Gán đúng cờ phe PK (`4` vs `5`) cho người chơi và đối thủ trong đấu trường Kanata (tự trả về `0` khi kết thúc) để PK bình thường; nối menu Ninja đệ nhất tại NPC Guriin `[22]` sang Thiên Địa Bảng.
+- **Auto tàn sát hết kẹt "Né" & hết lặp đổi khu khi né TA/TL** — Đồng bộ tọa độ trước đòn đánh sau chuyển map để tránh server báo miss `"Né"` vĩnh viễn; khi bật né Tinh Anh/Thủ Lĩnh sẽ ưu tiên tìm quái thường an toàn trong khu hiện tại trước và giữ cooldown đổi khu `1,5s` chống treo máy.
+- **Mở khóa KC Nhặt & sửa Item Del / Item Throw trên E5/E72** — Bỏ trần cứng `150px` khi chơi offline để tôn trọng đúng `KC Nhặt` đã cài; lưu cấu hình RMS cho Item Del/Throw, sửa lỗi lệch chỉ số con trỏ danh sách và cho chạy dọn đồ định kỳ ngay cả khi chưa bật Auto train.
+- **Sửa lỗi Chuyển hóa trang bị (`270`/`271`) trừ `-2` & không cập nhật UI** — Đọc không dấu vị trí ô hành trang `>= 128` (hành trang 180 ô) ở gói `-88`, đồng bộ hoàn trả vật phẩm qua `StackClient` khi đóng/đổi ô và cho phép gộp lại stack có hạn sử dụng khi hủy/trả về.
+- **Mở rộng rương đồ NPC Kamamura lên 120 ô** — Tăng từ `30` lên `120` ô chứa với định dạng lưu đuôi `BOX2` tương thích ngược hoàn toàn với save cũ.
+
 ## v1.26.93 (15/12/2026)
 
 - **Danh hiệu hiển thị và cộng đủ chỉ số** — Khôi phục bộ chỉ số mặc định cho toàn bộ danh hiệu; tự bổ sung lại chỉ số cho các danh hiệu cũ (0 dòng) khi xem thông tin (CMD 42), mặc vào hoặc tính chỉ số nhân vật, đồng thời vẫn giữ chặn lớp vẽ mặt bị lỗi.
