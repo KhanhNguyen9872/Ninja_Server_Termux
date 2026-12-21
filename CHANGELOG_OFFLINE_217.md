@@ -1,3 +1,21 @@
+## v1.26.96 — 21/12/2026 (GMT+7)
+
+- **Bản thường (Normal):** `NinjaSchoolOffline_v1.26.96.jar` · 12,92 MB · SHA-256 `6D98A3CAC2023B606A2BE78BEB0D91BBC01234BF78FF2539547AB54AE2A0F17B`
+- **Bản nhẹ (Low):** `NinjaSchoolOffline_low_v1.26.96.jar` · 8,19 MB · SHA-256 `8C7039C84C0D1FA9FE2BB472402D0A59760E8738197038AAE0299AA2F2926730`
+- **Sửa lỗi bị đá ra ở Làng Cổ (`138`), Làng Truyền Thuyết (`162`), và Làng Địa Ngục (`177`) (#187):**
+  - Đổi `Cổ lệnh (490)` và `Truyền thuyết lệnh (833)` gửi đúng gói `MAP_CLEAR (-16)` thay vì `-22` (`CHAT_PRIVATE`).
+  - Đóng gói sẵn đủ 34 map `map/160..193` vào cả 2 JAR Normal & Low và nâng vòng preload `en.<clinit>()` lên `194`, loại bỏ hoàn toàn lỗi race khi tải map async `-28/-109`.
+  - Siết bán kính cổng `WP[0]` tại Làng Cổ (`138`) về `24px` để điểm spawn `(109, 408)` không kích nhầm cổng ra khu săn.
+- **Mở rộng nâng cấp Trang bị thú cưỡi, Thú cưỡi, Trang bị vĩ thú, Vĩ thú, Yoroi + sửa treo NPC:**
+  - Mở thêm mục **`Tinh luyện`** ngay tại **NPC Kenshinto (`6`)** ở mọi làng (song song với **Kagai `32`** ở 3 trường).
+  - Hỗ trợ **Tinh luyện vật phẩm (UI 44)** cho **Yoroi (`type 12`)**, **Trang bị thú cưỡi (`type 29..32`)**, và **Trang bị vĩ thú (`type 35..38`)**; tự khởi tạo dòng độ tinh luyện `85 = 0` và chỉ số chuẩn nếu đồ rơi chưa có sẵn dòng `85`.
+  - Bổ sung 2 nút nâng cấp trực tiếp **`Thăng sao thú cưỡi`** và **`Nâng cấp Vĩ thú`** ngay trong menu `Tinh luyện` tại Kenshinto/Kagai kèm hướng dẫn chi tiết.
+  - Sửa lỗi treo hộp thoại `"Xin chờ"` khi bấm **`Nói chuyện`** vào các NPC không có dòng thoại gốc (Soba `20`, Matsurugi `23`, Deidara `40`, Trưởng Làng Địa Ngục `48`, v.v.).
+- **Khôi phục độ mượt Auto tàn sát & Auto nhiệm vụ hằng ngày như `v1.26.93`:**
+  - Xóa thao tác ép dịch chuyển `m.a(mob.g, mob.h)` trước `CMD 60`; chỉ giữ đồng bộ nhẹ tọa độ chưa gửi `(m.ao, m.ap)`.
+  - Giới hạn logic né TA/TL cục bộ chỉ chạy khi bật bộ lọc quái trong Tàn sát (`ek` với `roleMask >= 0`), giữ nguyên luồng mượt của `v1.26.93` cho Tàn sát All và Auto NVHN, đồng thời chặn xung đột đổi khu qua lại.
+- **Bổ sung hướng dẫn chơi Multiplayer trên nhiều máy Nokia E5 / E72.**
+
 ## v1.26.94 (16/12/2026)
 
 - **Phím cách khi chat & phím tắt kỹ năng trên E72/E5** — Sửa phím Space (`32`) gõ mượt trong khung chat và ô nhập liệu kể cả khi không ở chế độ QWERTY; đổi 3 phím gán kỹ năng từ `Q W E` sang `" ( )` để đồng bộ với di chuyển bàn phím số và không còn xung đột chữ khi chat.
