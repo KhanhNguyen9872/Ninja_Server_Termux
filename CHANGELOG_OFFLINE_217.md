@@ -1,3 +1,32 @@
+## v1.26.97 — 25/12/2026 (GMT+7)
+
+- **Bản thường (Normal):** `NinjaSchoolOffline_v1.26.97.jar` · 12,93 MB · SHA-256 `1AF8E0EA983438F3D66F7A275464B3B6A2D887B07893ADC05DBE5E1C63F5C085`
+- **Bản nhẹ (Low):** `NinjaSchoolOffline_low_v1.26.97.jar` · 8,20 MB · SHA-256 `DE56E4203C71BE5052C1255EB2F7D134407D89A14BAF939490F2BC57AF1AC783`
+- **Sửa lỗi chọn nhầm menu ở các NPC:**
+  - Tại **Kenshinto** và **Kagai** (`Tinh luyện -> Nâng cấp vĩ thú / Thăng sao thú cưỡi`) đã mở đúng tính năng nâng cấp thay vì ra bảng xếp hạng đại gia.
+  - Tại **Guriin** (`Bảng xếp hạng`) đã hiển thị đúng bảng xếp hạng theo từng môn phái.
+  - Tại **Rikudou** (`Chiến trường -> Top -> Top Tháng`) không còn bị tự nhận nhiệm vụ hằng ngày khi chưa nhận nhiệm vụ.
+  - Thêm mục **Hướng dẫn BST/CT** tại **Kamakura -> Chức năng khác** để dễ xem cách dùng Bộ sưu tập và Cải trang.
+- **Mở rộng phần thưởng các hoạt động:**
+  - Nâng cấp và bổ sung phần thưởng cho **Chiến trường** (chia mốc điểm kèm thưởng thêm phe thắng), **Chiến trường kẹo**, **Rương chiến trường**, **Top Chiến trường** (thêm nút nhận thưởng Top Tuần và Top Tháng tại Rikudou), **Ninja Tài Năng** và **Thiên Địa Bảng** (thêm nút nhận thưởng hạng mỗi ngày).
+- **Cập nhật NPC Shinwa:**
+  - Thêm nút **Bật / Tắt Bot bán hàng** ngay tại NPC Shinwa (dùng được ngay cả khi không bật cheat để cày chay).
+  - Mở bán và mua lại các vật phẩm có thời hạn sử dụng trên Shinwa.
+- **Thêm bảng Cấu hình Mod / Cheat tại NPC Admin (khi đã bật cheat):**
+  - Bật/tắt chế độ tất cả vật phẩm farm quái, boss và phần thưởng đều **không khóa**.
+  - Tự chỉnh tỷ giá đổi **Lượng → Xu** và **Lượng → Yên** (khi bật cheat có thể đổi từ 1 lượng trở lên).
+  - Tự chỉnh lượng **Yên, Xu, Lượng** rơi ra theo cấp quái khi đánh quái.
+  - Bật/tắt rơi thêm phần thưởng (trang bị, Xu, đá cấp 6–7) khi farm Tinh Anh và Thủ Lĩnh.
+  - Tự chỉnh **tỉ lệ nâng cấp tối đa** (mở giới hạn từng mốc từ `+1` đến `+16`) và **EXP cần nâng cấp** riêng cho Vũ khí, Trang bị, Trang sức; giao diện nâng cấp hiển thị đúng tỉ lệ sau khi chỉnh.
+  - Thêm mục **Xóa điểm hiếu chiến** tại `NPC Admin -> Tùy chỉnh Server`.
+- **Cải thiện bàn phím Nokia E5 / E72 và Auto:**
+  - Sửa lỗi không gõ được chữ **`w`** khi chat trên **Nokia E5** và lỗi phím tắt kỹ năng **`" ( )`** không hoạt động trên **Nokia E72**.
+  - Thêm phím nóng **`?`** để ngắt **Auto** ngay lập tức (kể cả khi nhân vật đang chuyển map liên tục không gõ được lệnh chat).
+  - Khắc phục lỗi bật/tắt Auto qua nhiều map bị đánh chậm hoặc không vào sát thương.
+- **Sửa lỗi bị đá về làng ở Làng Cổ / Làng Truyền Thuyết / Làng Địa Ngục và kẹt Hang 5x:**
+  - Save cũ còn điểm hiếu chiến khi dùng Cổ lệnh, Truyền thuyết lệnh hoặc vào Làng Địa Ngục sẽ hiện thông báo rõ ràng thay vì bị đá về làng và mất lệnh bài.
+  - Sửa lỗi kẹt không chuyển map được khi đi **Hang 5x**, đồng thời báo rõ các nhánh hang còn chưa dọn xong quái để mở cửa Ngân lang động.
+
 ## v1.26.96 — 21/12/2026 (GMT+7)
 
 - **Bản thường (Normal):** `NinjaSchoolOffline_v1.26.96.jar` · 12,92 MB · SHA-256 `6D98A3CAC2023B606A2BE78BEB0D91BBC01234BF78FF2539547AB54AE2A0F17B`
@@ -15,6 +44,11 @@
   - Xóa thao tác ép dịch chuyển `m.a(mob.g, mob.h)` trước `CMD 60`; chỉ giữ đồng bộ nhẹ tọa độ chưa gửi `(m.ao, m.ap)`.
   - Giới hạn logic né TA/TL cục bộ chỉ chạy khi bật bộ lọc quái trong Tàn sát (`ek` với `roleMask >= 0`), giữ nguyên luồng mượt của `v1.26.93` cho Tàn sát All và Auto NVHN, đồng thời chặn xung đột đổi khu qua lại.
 - **Bổ sung hướng dẫn chơi Multiplayer trên nhiều máy Nokia E5 / E72.**
+
+## v1.26.95 (17/12/2026)
+
+- **Sửa lỗi không mở được ứng dụng trên Nokia E5 / E72 ở bản v1.26.94.**
+- **Sửa phân loại Quần Sixgirl và các bộ Cải trang / Thời trang (Sixgirl, Buffalo, Rube, Sumil, Fairies, Anime...) về đúng ô Trang bị 2**, mặc vào không còn thay thế trang bị +16 ở Trang bị 1.
 
 ## v1.26.94 (16/12/2026)
 
