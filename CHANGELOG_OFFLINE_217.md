@@ -1,3 +1,9 @@
+## v1.26.98 (28/12/2026)
+
+- Tối ưu hiệu năng tổng thể: giảm giật lag, giảm khựng khi đánh quái, chuyển map và lưu game.
+- Giảm tiêu thụ RAM và hạn chế đọc/ghi bộ nhớ thừa trên máy yếu (Nokia E5/E72).
+- Cải thiện độ mượt khi chơi nhiều người (Multiplayer).
+
 ## v1.26.97 — 25/12/2026 (GMT+7)
 
 - **Bản thường (Normal):** `NinjaSchoolOffline_v1.26.97.jar` · 12,93 MB · SHA-256 `1AF8E0EA983438F3D66F7A275464B3B6A2D887B07893ADC05DBE5E1C63F5C085`
