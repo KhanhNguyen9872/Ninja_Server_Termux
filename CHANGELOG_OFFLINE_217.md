@@ -4,6 +4,14 @@
 - Giảm tiêu thụ RAM và hạn chế đọc/ghi bộ nhớ thừa trên máy yếu (Nokia E5/E72).
 - Cải thiện độ mượt khi chơi nhiều người (Multiplayer).
 
+## v1.26.99 (29/12/2026)
+
+- **Hang động:** Sửa lỗi thoát hang sớm (0 rương) bị kẹt thông báo nhận thưởng; tự động gỡ kẹt cho save cũ; tránh mất điểm hang khi bấm lệnh bài lúc còn rương chưa nhận.
+- **Nhiệm vụ hằng ngày & điểm danh:** Hủy nhiệm vụ hằng ngày không còn làm hụt lượt điểm danh tại NPC Admin.
+- **Shinwa:** Sửa phí đăng bán vật phẩm về đúng 5.000 xu.
+- **Boss map thường & Đảo Hebi:** Sửa lỗi boss hồi sinh trên map thường bị ẩn khi quay lại map và mở rộng tầm đánh boss bay Xích Phiến Thiên Long trên Đảo Hebi.
+- **Phím tắt Nokia E72:** Hỗ trợ thêm phím tắt kỹ năng `Q / W / E` cho Nokia E72 (vẫn giữ `" ( )` cho Nokia E5 và không ảnh hưởng gõ chat).
+
 ## v1.26.97 — 25/12/2026 (GMT+7)
 
 - **Bản thường (Normal):** `NinjaSchoolOffline_v1.26.97.jar` · 12,93 MB · SHA-256 `1AF8E0EA983438F3D66F7A275464B3B6A2D887B07893ADC05DBE5E1C63F5C085`
