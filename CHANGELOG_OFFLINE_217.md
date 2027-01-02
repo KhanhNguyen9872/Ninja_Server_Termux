@@ -4,6 +4,11 @@
 - Giảm tiêu thụ RAM và hạn chế đọc/ghi bộ nhớ thừa trên máy yếu (Nokia E5/E72).
 - Cải thiện độ mượt khi chơi nhiều người (Multiplayer).
 
+## v1.26.100 (02/01/2027)
+
+- **Thất Thú Ải:** Sửa lỗi treo màn hình `"Đang tải..."` khi vào đợt cuối (Mực Ống Đỏ).
+- **Thất Thú Ải:** Khôi phục lại đợt 1 **Ong Cánh Trắng**, đủ trọn bộ 7 đợt (Ong Cánh Trắng → Chuột Ú → Thạch Giác → Bọ Cánh Cứng → Ốc Sên Gai → Ma Một Mắt → Mực Ống Đỏ).
+
 ## v1.26.99 (29/12/2026)
 
 - **Hang động:** Sửa lỗi thoát hang sớm (0 rương) bị kẹt thông báo nhận thưởng; tự động gỡ kẹt cho save cũ; tránh mất điểm hang khi bấm lệnh bài lúc còn rương chưa nhận.
